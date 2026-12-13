@@ -2,7 +2,6 @@
 
 A machine learning system that predicts power loss in solar panels and recommends maintenance actions — deployed as a live web application.
 
-> **Live Demo:** *(add your Render/Railway URL here)*  
 > **Dataset:** [Kaggle — Solar Power Generation Data](https://www.kaggle.com/datasets/anikannal/solar-power-generation-data)
 
 ---
